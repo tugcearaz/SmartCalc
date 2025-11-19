@@ -1,0 +1,31 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BSM352_ODEV2.CreditPage"
+             Title="Kredi Hesaplama"
+             Padding="20">
+
+    <StackLayout Spacing="15">
+
+        <Label Text="Kredi Türü"/>
+        <Picker x:Name="CreditTypePicker">
+            <Picker.Items>
+                <x:String>İhtiyaç Kredisi</x:String>
+                <x:String>Taşıt Kredisi</x:String>
+                <x:String>Konut Kredisi</x:String>
+            </Picker.Items>
+        </Picker>
+
+        <Label Text="Kredi Tutarı"/>
+        <Entry x:Name="AmountEntry" Keyboard="Numeric"/>
+
+        <Label Text="Faiz Oranı (%)"/>
+        <Entry x:Name="RateEntry" Keyboard="Numeric"/>
+
+        <Label Text="Vade (Ay)"/>
+        <Slider x:Name="TermSlider" Minimum="1" Maximum="120" ValueChanged="TermSlider_ValueChanged"/>
+        <Label x:Name="TermLabel" Text="Vade: 1 Ay"/>
+
+        <Button Text="Hesapla" Clicked="CalculateButton_Clicked"/>
+        <Label x:Name="ResultLabel" FontSize="18" TextColor="#00ffff"/>
+    </StackLayout>
+</ContentPage>

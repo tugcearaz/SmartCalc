@@ -1,0 +1,17 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BSM352_ODEV2.BmiPage"
+             Title="Vücut Kitle İndeksi Hesaplama"
+             Padding="20">
+    <StackLayout Spacing="15">
+        <Label Text="Kilo (kg)"/>
+        <Slider x:Name="WeightSlider" Minimum="30" Maximum="200" ValueChanged="WeightSlider_ValueChanged"/>
+        <Label x:Name="WeightLabel" Text="70 kg"/>
+
+        <Label Text="Boy (cm)"/>
+        <Slider x:Name="HeightSlider" Minimum="100" Maximum="220" ValueChanged="HeightSlider_ValueChanged"/>
+        <Label x:Name="HeightLabel" Text="170 cm"/>
+
+        <Label x:Name="BmiLabel" Text="VKİ: 24.22" FontSize="20" TextColor="#00ffff"/>
+    </StackLayout>
+</ContentPage>
